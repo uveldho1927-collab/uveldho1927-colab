@@ -52,6 +52,8 @@ An AI-powered Python coding assistant built to help users generate, explain, deb
 
 A web-based E-Canteen Management System developed using Emergent AI, designed to simplify digital food ordering and canteen management.
 
+**Technologies:** Emergent AI
+
 ### 3. Personal Portfolio Website
 
 A professional portfolio showcasing my introduction, technical skills, projects, and contact information.
@@ -65,12 +67,7 @@ A professional portfolio showcasing my introduction, technical skills, projects,
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=uveldho1927-collab&show_icons=true&theme=tokyonight&hide_border=true" height="165"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=uveldho1927-collab&layout=compact&theme=tokyonight&hide_border=true" height="165"/>
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=uveldho1927-collab&theme=tokyonight&hide_border=true" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=uveldho1927-collab&theme=tokyo-night&hide_border=true" width="100%" />
 </p>
 
 ---
