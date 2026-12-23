@@ -24,8 +24,13 @@ I enjoy building practical projects, exploring emerging technologies, and improv
 
 ## 🛠️ Tech Stack
 
-<p>
-  <img src="https://skillicons.dev/icons?i=python,html,css,js,git,github,vscode" />
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=uveldho1927-collab&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=uveldho1927-collab&layout=compact&theme=tokyonight&hide_border=true" height="165" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=uveldho1927-collab&theme=tokyonight&hide_border=true" />
 </p>
 
 **Libraries & Tools**
