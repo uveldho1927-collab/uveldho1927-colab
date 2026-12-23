@@ -49,6 +49,9 @@ An AI-powered Python coding assistant built to help users generate, explain, deb
 [View My GitHub Project](https://github.com/uveldho1927-collab/AI-Python-Coding-Assistant)
 
 ### 2.E-canteen Management system
+
+A web-based E-Canteen Management System developed using Emergent AI, designed to simplify digital food ordering and canteen management.
+
 ### 3. Personal Portfolio Website
 
 A professional portfolio showcasing my introduction, technical skills, projects, and contact information.
