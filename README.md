@@ -80,6 +80,7 @@ A professional portfolio showcasing my introduction, technical skills, projects,
 
 ---
 
+
 <p align="center">
   ⭐ Thanks for visiting my profile!
   <br/>
